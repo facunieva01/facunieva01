@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Hola 👋, soy Facundo Nieva</h1>
 
-<!--
-**facunieva01/facunieva01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Desarrollador web fullstack. Me gusta crear aplicaciones que resuelvan
+problemas reales y ofrecer buenas experiencias de usuario.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=TUUSUARIO&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Sobre mí
+
+
+- 🎓 Actualmente estoy estudiando una **Tecnicatura Universitaria en Programación en la UTN de Rosario-Santa Fe**
+- 💻 Todos mis proyectos están disponibles en **[mi GitHub](https://github.com/facunieva01)**
+- 📫 Contacto: [Enviar email](mailto:facunieva4455@gmail.com)
+- 📱 Conóceme más en mi **[Instagram](https://www.instagram.com/facunieeva/)**
+- 🌐 Portfolio: [Mi Portfolio](https://TULINK)
+
+---
+
+### 🛠️ Lenguajes y herramientas
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,git,github,mysql,vscode" />
+</p>
+
+---
+
+⭐ Siempre buscando aprender nuevas tecnologías y mejorar mis habilidades como desarrollador.
