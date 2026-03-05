@@ -17,7 +17,7 @@ problemas reales y ofrecer buenas experiencias de usuario.
 - 🎓 Actualmente estoy estudiando una **Tecnicatura Universitaria en Programación en la UTN de Rosario-Santa Fe**
 - 💻 Todos mis proyectos están disponibles en **[mi GitHub](https://github.com/facunieva01)**
 - 📫 Contacto: [Enviar email](mailto:facunieva4455@gmail.com)
-- 📱 Conóceme más en mi **[Instagram](https://www.instagram.com/facunieeva/)**
+- 📱 Conóceme más **[FacundoNieva](https://www.instagram.com/facunieeva/)**
 - 🌐 Portfolio: [Mi Portfolio](https://TULINK)
 
 ---
